@@ -1,2 +1,2 @@
-[English](/BiliGoldenWater/MidiPlayer/wiki/en)
-[简体中文](/BiliGoldenWater/MidiPlayer/wiki/zh-cn)
+[English](/BiliGoldenWater/MidiPlayer/wiki/English)
+[简体中文](/BiliGoldenWater/MidiPlayer/wiki/简体中文/test)
